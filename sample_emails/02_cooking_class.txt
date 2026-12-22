@@ -1,0 +1,14 @@
+From: hello@casadasal.example
+Subject: New prices
+
+Hi,
+
+Product: Private cooking class
+Price: 150 EUR
+VAT: 23% not included
+Valid from: 2027-03-01
+Valid to: 2027-10-31
+Cancellation: free up to 7 days before
+
+Thank you,
+Casa da Sal (fictional supplier)

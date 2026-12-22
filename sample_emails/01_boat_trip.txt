@@ -1,0 +1,16 @@
+From: bookings@bluewave.example
+Subject: 2027 rates
+
+Hello,
+
+Please find our new rates below.
+
+Product: Private sunset boat trip
+Price: 320 EUR
+VAT: included
+Valid from: 2027-01-01
+Valid to: 2027-12-31
+Cancellation: free up to 48 hours before
+
+Best regards,
+Blue Wave Boats (fictional supplier)

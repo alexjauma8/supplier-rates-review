@@ -1,0 +1,12 @@
+From: info@valeverde.example
+Subject: Wine tour
+
+Good morning,
+
+Product: Private wine tour
+Price: 210 EUR
+Valid from: 2027-01-01
+Valid to: 2027-12-31
+
+Kind regards,
+Vale Verde Wines (fictional supplier)
